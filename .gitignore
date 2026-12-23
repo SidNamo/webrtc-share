@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+server/dist/
+client/dist/
+.env
+docker-compose.yml
+*.log
+*.swp
+.DS_Store
